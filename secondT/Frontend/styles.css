@@ -1,0 +1,39 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(255, 252, 248);
+    margin: 0;
+    padding: 30px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    max-width: 1200px;
+    margin: auto;
+    background-color: white;
+    padding: 25px;
+    border: 1px solid #ddd;
+    border-top-right-radius: 15px;
+    border-top-left-radius: 15px;
+}
+
+.container h1 {
+    font-size: 28px;
+    margin: 0;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.lineb {
+    border: 1px solid #ddd;
+}
+
+.toolbar {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    
+}
