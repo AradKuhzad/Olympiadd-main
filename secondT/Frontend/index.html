@@ -10,6 +10,8 @@
     <main class="container">
         <h1>مدیریت سفارش ها</h1>
 
+        <p class="lineb"></p>
+
         <div class="toolbar">
             <input type="text" id="search" placeholder="جستجو محصول">
 
@@ -30,6 +32,12 @@
             <button id="addbtn">اضافه کردن محصول</button>
         </div>
 
+        <form id="orderForm" class="hidden">
+            <h2 id="formTitle">اضافه کردن محصول</h2>
+
+            <input type="text" id="customer" placeholder="نام مشتری" required>
+            <input type="text" id="product" placeholder="نام محصول" required>
+            <input type="number" id="quantity" placeholder="مقدار" required>
             <input type="number" id="price" placeholder="قیمت" required>
             <input type="date" id="date" required>
 
@@ -48,6 +56,7 @@
             <thead>
                 <tr>
                     <th>شناسه</th>
+                    <th>مشتری</th>
                     <th>محصول</th>
                     <th>مقدار</th>
                     <th>قیمت</th>
@@ -62,5 +71,6 @@
 
     </main>
 
+    <script src="script.js"></script>
 </body>
 </html>
