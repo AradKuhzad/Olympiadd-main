@@ -6,6 +6,9 @@ let editId = null;
 const defaultOrders = [
     {
     id: 1001,
+    customer: "آراد",
+    product: "لپتاپ",
+    quantity: 2,
     price: 10,
     date: "2026-10-12"
     }
