@@ -6,17 +6,11 @@ const defaultOrders = [
     date: "2026-10-12"
     }
 ];
-     if (!response.ok) {
-        throw new Error("Something went wrong")
-     }
-     orders = await response.json()   
-    } catch (error) {
-        orders = defaultOrders;
-        console.error(error)
-    }
-     ShowOrder();
-    }
-    
+
+    for (let i = 0; i < orders.length; i++) {
+        let order = orders[i];
+
+        let found = order.customer.toLowerCase().includes(text);
                 <td>${order.id}</td>
                 <td>${order.customer}</td>
                 <td>${order.product}</td>
