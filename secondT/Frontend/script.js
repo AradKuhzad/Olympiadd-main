@@ -13,6 +13,11 @@ const defaultOrders = [
     date: "2026-10-12"
     }
 ];
+
+let orders;
+async function loadOrders() {
+    try {
+    const response = await fetch("./../Database/order.json")
      if (!response.ok) {
         throw new Error("Something went wrong")
      }
