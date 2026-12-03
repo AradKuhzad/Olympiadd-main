@@ -1,3 +1,7 @@
+
+const defaultOrders = [
+    {
+    id: 1001,
     price: 10,
     date: "2026-10-12"
     }
