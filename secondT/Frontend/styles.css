@@ -50,6 +50,9 @@ input {
 }
 
 button {
+  cursor: pointer;
+  background: #222;
+  color: white;
   border: none;
 }
 
