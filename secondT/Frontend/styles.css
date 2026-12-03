@@ -34,6 +34,14 @@ body {
 .toolbar {
     display: flex;
     flex-direction: row;
+#orderForm.hidden {
+    display: none;
+}
+
+#orderForm h2 {
+    width: 100%;
+}
+/*
 th, td {
     display: table-cell;
     border: 1px solid #ccc;
