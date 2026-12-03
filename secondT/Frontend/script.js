@@ -13,11 +13,6 @@ const defaultOrders = [
     date: "2026-10-12"
     }
 ];
-
-let orders;
-async function loadOrders() {
-    try {
-    const response = await fetch("./../Database/order.json")
      if (!response.ok) {
         throw new Error("Something went wrong")
      }
@@ -40,7 +35,10 @@ function ShowOrder() {
     for (let i = 0; i < orders.length; i++) {
         let order = orders[i];
 
-        let found =     let status = document.getElementById("filter").value;
+        let found = order.customer.toLowerCase().includes(text);
+        if (found && (status === "All" || order.status === status)) {
+            let row = document.createElement("tr");
+            row.innerHTML = `
                 <td>${order.id}</td>
                 <td>${order.customer}</td>
                 <td>${order.product}</td>
