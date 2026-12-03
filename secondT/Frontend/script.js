@@ -6,6 +6,17 @@ const defaultOrders = [
     date: "2026-10-12"
     }
 ];
+     if (!response.ok) {
+        throw new Error("Something went wrong")
+     }
+     orders = await response.json()   
+    } catch (error) {
+        orders = defaultOrders;
+        console.error(error)
+    }
+     ShowOrder();
+    }
+    
                 <td>${order.id}</td>
                 <td>${order.customer}</td>
                 <td>${order.product}</td>
