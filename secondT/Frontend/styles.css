@@ -93,6 +93,17 @@ th,td {
     border-collapse: collapse;
 }
 */
+table {
+    width: 100%;
+    border-collapse: collapse !important;
+    border-spacing: 0;
+    border: 0;
+}
+
+tr {
+    display: table-row;
+}
+
 th, td {
     display: table-cell;
     border: 1px solid #ccc;
