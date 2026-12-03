@@ -50,6 +50,10 @@ input {
 }
 
 button {
+  border: none;
+}
+
+button:hover {
 #orderForm.hidden {
     display: none;
 }
