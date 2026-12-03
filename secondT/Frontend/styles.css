@@ -34,6 +34,16 @@ body {
 .toolbar {
     display: flex;
     flex-direction: row;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+input {
+  min-width: 0;
+}
+
+button {
 #orderForm.hidden {
     display: none;
 }
