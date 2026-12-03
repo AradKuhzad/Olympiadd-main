@@ -6,6 +6,9 @@ const defaultOrders = [
     date: "2026-10-12"
     }
 ];
+let orders;
+async function loadOrders() {
+    try {
      if (!response.ok) {
         throw new Error("Something went wrong")
      }
@@ -17,13 +20,6 @@ const defaultOrders = [
      ShowOrder();
     }
     
-
-
-function ShowOrder() {
-    table.innerHTML = "";
-
-    let text = document.getElementById("search").value.toLowerCase();
-    let status = document.getElementById("filter").value;
 
     for (let i = 0; i < orders.length; i++) {
         let order = orders[i];
