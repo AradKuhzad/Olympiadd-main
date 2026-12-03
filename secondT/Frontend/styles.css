@@ -34,6 +34,12 @@ body {
 .toolbar {
     display: flex;
     flex-direction: row;
-    gap: 5px;
-    
+}
+
+.edit {
+  background: #2563eb;
+}
+
+#message {
+    margin-top: 20px;
 }
