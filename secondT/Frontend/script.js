@@ -1,3 +1,7 @@
+    price: 10,
+    date: "2026-10-12"
+    }
+];
                 <td>${order.id}</td>
                 <td>${order.customer}</td>
                 <td>${order.product}</td>
